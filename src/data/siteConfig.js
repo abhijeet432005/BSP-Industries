@@ -12,9 +12,9 @@ export const siteConfig = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.bpsindustriesgroup.com").replace(/\/$/, ""),
 
   // Dummy placeholders — update in .env.local
-  phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+91 98765 43210",
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919876543210",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "sales@forgeandfield.example",
+  phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+91 9355566073",
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919355566073",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "bpsindustriesgroup@gmail.com",
 
   address: {
     line1: "2nd Floor, Building No. 116",

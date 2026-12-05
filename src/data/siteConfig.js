@@ -12,7 +12,7 @@ export const siteConfig = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.bpsindustriesgroup.com").replace(/\/$/, ""),
 
   // Dummy placeholders — update in .env.local
-  phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+91 9355566073",
+  phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+91 9355566073, 9868383339",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919355566073",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "bpsindustriesgroup@gmail.com",
 
